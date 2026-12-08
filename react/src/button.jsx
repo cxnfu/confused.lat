@@ -4,7 +4,9 @@ import { useState } from 'react'
 //
 
 export function AppButton () {
-    <section className="Home">
+    return (
+      <section className="Home">
         <button>Home</button>
-    </section>
+      </section>
+    );
 }

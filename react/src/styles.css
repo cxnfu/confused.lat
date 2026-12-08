@@ -1,7 +1,14 @@
-@import url(https://fonts.googleapis.com/css2?family=Poppins&display=swap);
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-.Button {
-    display: flex;
-    flex-wrap: gap-4;
-    align-items: center;
+/*
+   A partir de aquí el CSS propio del proyecto. Los estilos de layout que
+   usaban NextUI (clases como text-default-600, max-w-[340px], gap-5) ahora
+   resuelven porque las directivas de arriba generan el CSS de Tailwind.
+*/
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, sans-serif;
 }

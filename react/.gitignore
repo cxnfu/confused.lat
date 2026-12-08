@@ -1,0 +1,13 @@
+# dependencias
+node_modules/
+
+# build de vite
+dist/
+
+# logs
+*.log
+npm-debug.log*
+
+# sistema
+.DS_Store
+Thumbs.db

@@ -112,7 +112,13 @@ var Terminal = Terminal || function(cmdLineContainer, outputContainer, config) {
   }
 
   this.login = (user, pw) => {
-    if (user === "akaconfused" && pw === "stefh1807") {
+    // Login 100% client-side: es un juguete, NO es seguridad real.
+    // Nunca metas aquí una contraseña real. Si alguna vez usaste una
+    // credencial real (ya estuvo publicada en el historial público de git),
+    // ROTALA ya: borrarla del código no la borra del historial.
+    var DEMO_USER = "akaconfused";
+    var DEMO_PASS = "demo"; // <-- placeholder, cámbiala por algo que no importe
+    if (user === DEMO_USER && pw === DEMO_PASS) {
       this.prompt = config.prompt.replace("user", user);
       $('.prompt').html(this.prompt);
       output_("Logged in as "+user);
