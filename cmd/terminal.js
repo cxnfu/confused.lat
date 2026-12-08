@@ -39,8 +39,8 @@ var Terminal = Terminal || function(cmdLineContainer, outputContainer, config) {
         }
       } else if (e.keyCode == 40) { // down
         histpos++;
-        if (histpos > history_.length) {
-          histpos = history_.length;
+        if (histpos > history.length) {
+          histpos = history.length;
         }
       }
 

@@ -30,9 +30,13 @@ document.querySelectorAll('.navbar-link').forEach(function(navbarLink){
   })
 });
 
-$('.navbar-item').click(function (e) {
-    var li = $(this).closest('li');
-    if (li.hasClass('active')) {
-        li.css('background-color', '#1A1C23');
-    }
+// Vanilla JS: la página de raíz NO carga jQuery.
+// (El bloque anterior usaba $(...) y lanzaba ReferenceError en consola.)
+document.querySelectorAll('.navbar-item').forEach(function (item) {
+    item.addEventListener('click', function () {
+        var li = item.closest('li');
+        if (li && li.classList.contains('active')) {
+            li.style.backgroundColor = '#1A1C23';
+        }
+    });
 });

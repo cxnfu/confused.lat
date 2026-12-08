@@ -1,0 +1,8 @@
+/* Estilos base de la página de admin (terminal jQuery). */
+body {
+  margin: 0;
+  background: #0f0f12;
+  color: #d1d1e0;
+  font-family: monospace;
+  min-height: 100vh;
+}

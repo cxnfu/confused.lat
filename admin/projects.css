@@ -1,0 +1,6 @@
+/* Hoja de estilos del panel de proyectos en admin (placeholder: aún sin proyectos). */
+.projects {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem;
+}

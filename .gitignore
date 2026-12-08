@@ -1,0 +1,15 @@
+# dependencias de todos los subproyectos
+node_modules/
+
+# build
+dist/
+.next/
+out/
+
+# logs
+*.log
+npm-debug.log*
+
+# sistema / macOS
+.DS_Store
+Thumbs.db
